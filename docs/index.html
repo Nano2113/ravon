@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LiteraryArt - Поэзия и Искусство</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+    <!-- Навигационная панель -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <i class="fas fa-pen-fancy"></i>
+                <span>LiteraryArt</span>
+            </div>
+            <ul class="navbar-menu">
+                <li><a href="index.html" class="nav-link active">Главная</a></li>
+                <li><a href="poems.html" class="nav-link">Стихи</a></li>
+                <li><a href="stories.html" class="nav-link">Истории</a></li>
+                <li><a href="writers.html" class="nav-link">Писатели</a></li>
+                <li><a href="articles.html" class="nav-link">Статьи</a></li>
+                <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+            </ul>
+            <div class="navbar-auth">
+                <button id="loginBtn" class="auth-btn">Вход</button>
+                <button id="registerBtn" class="auth-btn register-btn">Регистрация</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Модальное окно логина -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Вход в аккаунт</h2>
+            <form id="loginForm">
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Пароль" required>
+                <button type="submit" class="btn-primary">Войти</button>
+            </form>
+            <div class="divider">или</div>
+            <div id="google-signin" class="g_id_signin" data-type="standard"></div>
+        </div>
+    </div>
+
+    <!-- Модальное окно регистрации -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Регистрация</h2>
+            <form id="registerForm">
+                <input type="text" placeholder="Имя" required>
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Пароль" required>
+                <input type="password" placeholder="Подтвердите пароль" required>
+                <button type="submit" class="btn-primary">Зарегистрироваться</button>
+            </form>
+            <div class="divider">или</div>
+            <div id="google-signup" class="g_id_signin" data-type="standard"></div>
+        </div>
+    </div>
+
+    <!-- Герой секция -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Добро пожаловать в мир поэзии и искусства</h1>
+            <p>Откройте для себя великие произведения литературы, познакомьтесь с выдающимися писателями и поэтами</p>
+            <button class="btn-primary btn-large">Начать исследование</button>
+        </div>
+        <div class="hero-background"></div>
+    </section>
+
+    <!-- Основные категории -->
+    <section class="categories">
+        <h2>Главные разделы</h2>
+        <div class="categories-grid">
+            <div class="category-card">
+                <i class="fas fa-book"></i>
+                <h3>Стихи</h3>
+                <p>Прекрасная коллекция стихов разных эпох и стилей</p>
+                <a href="poems.html" class="btn-secondary">Изучить</a>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-scroll"></i>
+                <h3>Истории и рассказы</h3>
+                <p>Захватывающие истории от известных авторов</p>
+                <a href="stories.html" class="btn-secondary">Изучить</a>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-user-tie"></i>
+                <h3>Писатели</h3>
+                <p>Информация о 30+ великих писателей и поэтов</p>
+                <a href="writers.html" class="btn-secondary">Изучить</a>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-newspaper"></i>
+                <h3>Статьи</h3>
+                <p>Интересные статьи об искусстве и литературе</p>
+                <a href="articles.html" class="btn-secondary">Изучить</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Рекомендации -->
+    <section class="featured">
+        <h2>Рекомендуемые произведения</h2>
+        <div class="featured-grid">
+            <div class="featured-card">
+                <div class="featured-image"></div>
+                <h3>Евгений Онегин</h3>
+                <p class="author">Александр Пушкин</p>
+                <p class="description">Одна из самых известных поэм русской литературы</p>
+                <button class="btn-secondary">Читать</button>
+            </div>
+            <div class="featured-card">
+                <div class="featured-image"></div>
+                <h3>Мёртвые души</h3>
+                <p class="author">Николай Гоголь</p>
+                <p class="description">Сатирический роман о русском обществе</p>
+                <button class="btn-secondary">Читать</button>
+            </div>
+            <div class="featured-card">
+                <div class="featured-image"></div>
+                <h3>Война и мир</h3>
+                <p class="author">Лев Толстой</p>
+                <p class="description">Эпический роман об истории России</p>
+                <button class="btn-secondary">Читать</button>
+            </div>
+            <div class="featured-card">
+                <div class="featured-image"></div>
+                <h3>Преступление и наказание</h3>
+                <p class="author">Федор Достоевский</p>
+                <p class="description">Психологический роман о морали и совести</p>
+                <button class="btn-secondary">Читать</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подписка на новости -->
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <h2>Подпишитесь на новости</h2>
+            <p>Получайте еженедельные рекомендации новых произведений</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Ваш email" required>
+                <button type="submit" class="btn-primary">Подписаться</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>О сайте</h4>
+                <p>LiteraryArt - платформа для любителей поэзии и литературы</p>
+            </div>
+            <div class="footer-section">
+                <h4>Меню</h4>
+                <ul>
+                    <li><a href="poems.html">Стихи</a></li>
+                    <li><a href="stories.html">Истории</a></li>
+                    <li><a href="writers.html">Писатели</a></li>
+                    <li><a href="articles.html">Статьи</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Контакты</h4>
+                <ul>
+                    <li><a href="mailto:info@literaryart.ru">info@literaryart.ru</a></li>
+                    <li><a href="contacts.html">Форма обратной связи</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Социальные сети</h4>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 LiteraryArt. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
